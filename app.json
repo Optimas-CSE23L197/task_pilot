@@ -1,24 +1,126 @@
 {
   "expo": {
-    "name": "task_pilot",
+    "name": "TaskPilot",
     "slug": "task_pilot",
+    "scheme": "taskpilot",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/IconKitchen-Output/ios/AppIcon@3x.png",
     "userInterfaceStyle": "light",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/da2a3775-0e61-4e29-9328-609086b45922"
+    },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "icon": "./assets/IconKitchen-Output/ios/AppIcon@3x.png"
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
-      }
+        "backgroundColor": "#E8E9BB",
+        "foregroundImage": "./assets/IconKitchen-Output/android/res/mipmap-xxxhdpi/ic_launcher_foreground.png",
+        "backgroundImage": "./assets/IconKitchen-Output/android/res/mipmap-xxxhdpi/ic_launcher_background.png",
+        "monochromeImage": "./assets/IconKitchen-Output/android/res/mipmap-xxxhdpi/ic_launcher_monochrome.png"
+      },
+      "package": "com.animesh144.task_pilot",
+      "googleServicesFile": "./google-services.json",
+      "permissions": [
+        "CAMERA",
+        "RECORD_AUDIO",
+        "POST_NOTIFICATIONS",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "READ_MEDIA_IMAGES",
+        "READ_MEDIA_VIDEO",
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.READ_MEDIA_VISUAL_USER_SELECTED",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.READ_MEDIA_VIDEO",
+        "android.permission.READ_MEDIA_AUDIO"
+      ]
     },
     "web": {
-      "favicon": "./assets/favicon.png"
-    }
+      "favicon": "./assets/IconKitchen-Output/web/favicon.ico"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-status-bar",
+      "@react-native-community/datetimepicker",
+      "expo-updates",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow Task Pilot to access your camera.",
+          "microphonePermission": "Allow Task Pilot to access your microphone.",
+          "recordAudioAndroid": true
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#0056B3",
+          "defaultChannel": "default"
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow Task Pilot to use your location."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Allow Task Pilot to access your photos.",
+          "savePhotosPermission": "Allow Task Pilot to save photos."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow Task Pilot to access your photos.",
+          "cameraPermission": "Allow Task Pilot to access your camera."
+        }
+      ],
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Allow Task Pilot to access your microphone."
+        }
+      ],
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Allow Task Pilot to use the microphone.",
+          "speechRecognitionPermission": "Allow Task Pilot to convert your speech to text."
+        }
+      ],
+      "expo-document-picker",
+      "expo-video",
+      "expo-secure-store",
+      "@react-native-vector-icons/ionicons",
+      "expo-web-browser",
+      "@react-native-google-signin/google-signin",
+      "expo-sharing"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "da2a3775-0e61-4e29-9328-609086b45922"
+      },
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      }
+    },
+    "owner": "animesh144"
   }
 }

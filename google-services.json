@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "590506709927",
+    "project_id": "task-pilot-17232",
+    "storage_bucket": "task-pilot-17232.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:590506709927:android:c680db809b90352a2d1c82",
+        "android_client_info": {
+          "package_name": "com.animesh144.task_pilot"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDN_9Zy_nTR9YPnUGpMjqX6BYN1gwrp3YQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
